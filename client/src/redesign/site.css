@@ -1600,3 +1600,9 @@ html{scroll-behavior:auto;}
 .af-logo img{height:34px;width:auto;}
 @media(max-width:600px){.af-logo img{height:28px;}}
 .af-hero-brand-art img{mix-blend-mode:normal;}
+/* Hero effect demo switcher (only in the demo build) */
+.af-hero-demo-switch{position:fixed;z-index:60;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:4px;border-radius:999px;background:#061445e6;border:1px solid #ffffff2e;box-shadow:0 10px 30px #0006;backdrop-filter:blur(10px);max-width:calc(100vw - 16px);}
+.af-hero-demo-switch button{font:500 13px/1 Rubik,Arial,sans-serif;color:#cfe0ff;background:transparent;border:0;border-radius:999px;padding:11px 14px;cursor:pointer;white-space:nowrap;transition:background-color 160ms cubic-bezier(.23,1,.32,1),transform 120ms cubic-bezier(.23,1,.32,1);}
+.af-hero-demo-switch button[aria-pressed=true]{background:#eff4ff;color:#071748;}
+.af-hero-demo-switch button:active{transform:scale(.97);}
+@media(max-width:600px){.af-hero-demo-switch{bottom:10px}.af-hero-demo-switch button{font-size:12px;padding:10px 10px;}}
