@@ -1595,3 +1595,8 @@ html{scroll-behavior:auto;}
 @media(max-width:850px){.af-film-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.af-film:first-child{grid-column:1/-1;}.af-film-screen{height:300px;}.af-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.af-gallery-0{grid-row:auto;aspect-ratio:16/10;}.af-gallery-photo{min-height:0;}.af-gallery-caption{font-size:11px;padding:36px 10px 10px;}}
 @media(max-width:480px){.af-film-screen{height:245px;}.af-film:first-child .af-film-screen{height:230px;}.af-film-grid{gap:14px;}.af-film-caption h3{font-size:18px;}.af-film-caption p{font-size:12px;}.af-gallery-caption svg{display:none;}}
 @media(prefers-reduced-motion:reduce){.af-film-play{transition:none;}.af-film-screen button:hover .af-film-play{scale:1;}}
+
+/* New AI Finance logo (Dec 2026): wide lockup, white text, no tagline. */
+.af-logo img{height:34px;width:auto;}
+@media(max-width:600px){.af-logo img{height:28px;}}
+.af-hero-brand-art img{mix-blend-mode:normal;}
